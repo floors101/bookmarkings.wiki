@@ -1,0 +1,3 @@
+We have four beautiful different flooring ranges, from bespoke and pre-finished engineered wood flooring to  click vinyl and laminate, offering a multitude of variety, textures and designs at different price points.
+
+The jewel in our crown is our finished to order range of quality flooring, [Bespoke Woodflooring](https://jordanwoodfloors.co.uk/product-category/bespoke-wood/), which we have been producing in the UK for over 15 years. Explore our collections below.
